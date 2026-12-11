@@ -148,6 +148,7 @@ margin-bottom: 48px;
 }
 input{
      border: none;
+    outline: none;
     border-bottom: 1px solid #000;
     margin-bottom: 40px;
 }
@@ -159,6 +160,7 @@ button{
     border-radius: 8px;
     margin-bottom: 16px;
     line-height: 24px;
+    cursor: pointer;
 }
 a{
     color: #000000;
