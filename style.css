@@ -138,7 +138,9 @@ video {
 .shopnow__content{
   display: flex;
   justify-content: center;
+
   flex-grow: 6;
+
   p{
     letter-spacing: 1px;
   }
@@ -150,7 +152,8 @@ video {
 .header__language{
   flex-grow: 1;
   text-align: end;
-  }
+
+}
 
 .header__nav{
   display: flex;
@@ -814,3 +817,5 @@ input{
 
 
 /* ! Ulviyya end */
+
+
