@@ -140,6 +140,7 @@ video {
   justify-content: center;
 
   flex-grow: 6;
+
   p{
     letter-spacing: 1px;
   }
@@ -194,7 +195,6 @@ video {
     background-color: hsl(0, 0%, 93%);
     height: fit-content;
 
-
     border-radius: 6px;
   }
 
@@ -222,7 +222,6 @@ video {
 
 .header__func:has(input:focus-within) form{
   border: 2px solid gray;
-
 }
 
 .hero{
@@ -818,4 +817,5 @@ input{
 
 
 /* ! Ulviyya end */
+
 
