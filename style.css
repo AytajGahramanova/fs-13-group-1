@@ -110,3 +110,80 @@ video {
 [hidden] {
   display: none;
 }
+.sign-up{
+       width: 1440px;
+    display: flex;
+    align-items: center;
+    gap: 129px;
+    img{
+   width: 805px;
+    height: 781px;
+    object-fit: cover;
+
+}
+}
+
+.signup-form{
+width: 371px;
+height: 530px;
+margin-right: 135px;
+form{
+    display: flex;
+flex-direction: column;
+justify-content: center;
+}
+h5{
+     width: 345px;
+    font-size: 36px;
+    line-height: 30px;
+    letter-spacing: 4%;
+    color:#000000;
+    margin-bottom: 24px;
+}
+.signup__p{
+    font-size: 16px;
+    line-height: 24px;
+color:#000000;
+margin-bottom: 48px;
+}
+input{
+     border: none;
+    border-bottom: 1px solid #000;
+    margin-bottom: 40px;
+}
+button{
+    border: none;
+    width: 371px;
+    height: 56px;
+    font-size: 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    line-height: 24px;
+}
+a{
+    color: #000000;
+    margin-left: 16px;
+}
+}
+.form-btn{
+    background-color:#DB4444;
+    color: #FAFAFA;
+}
+.google_btn{
+     display: flex;
+     gap: 16px;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border: 1px solid #000000 !important;
+}
+.google_btn img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+.already-text{
+    color: #000000;
+    letter-spacing: 0%;
+    margin-left: 61px;
+}
