@@ -110,6 +110,7 @@ video {
 [hidden] {
   display: none;
 }
+/* Roya start */
 .sign-up{
        width: 1440px;
     display: flex;
@@ -148,6 +149,7 @@ margin-bottom: 48px;
 }
 input{
      border: none;
+    outline: none;
     border-bottom: 1px solid #000;
     margin-bottom: 40px;
 }
@@ -159,6 +161,7 @@ button{
     border-radius: 8px;
     margin-bottom: 16px;
     line-height: 24px;
+    cursor: pointer;
 }
 a{
     color: #000000;
@@ -188,7 +191,183 @@ a{
     margin-left: 61px;
 }
 
+.logIn{
+      width: 1440px;
+    display: flex;
+    align-items: center;
+    gap: 129px;
+    img{
+width: 805px;
+height: 781px;
+}
+}
+.logIn-form{
+    width: 371px;
+    height: 326px;
+    margin-right: 135px;
+form{
+    display: flex;
+flex-direction: column;
+justify-content: center;
+}
+h6{
+    width: 345px;
+    font-size: 36px;
+    line-height: 30px;
+    letter-spacing: 4%;
+    color:#000000;
+    margin-bottom: 24px;
+}
+.logIn__p {
+    font-size: 16px;
+    line-height: 24px;
+    color: #000;
+    margin-bottom: 48px;
+}
+input{
+     border: none;
+    border-bottom: 1px solid #000;
+    margin-bottom: 48px;
+}
+.logIn-btn{
+    width: 143px;
+    height: 56px;
+    background-color: #DB4444;
+    color: #FAFAFA;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.password__text{
+    color: #DB4444;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+}
+.btn-p{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.wishlist-class {
+   width: 1170px;
+    height: 320px;
+    margin: 0 auto;
+    gap: 30px;
+    border: none;
+    border-radius: 8px;
+}
+.wishlist_home{
+    width: 1170px;
+    height: 56px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    .wishlist_btn{
+        width: 223px;
+        height: 56px;
+        background-color:white;
+    }
+}
+.wislist_card {
+    width: 1170px; 
+    height: 320px;
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-around;
+    gap: 30px;
+}
+.card1 {
+    width: 270px;
+    height: 250px;
+    background-color: #F5F5F5;
+}
 
+.cupons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 12px;
+}
+
+.card1_img {
+    display: block;
+    width: 190px;
+    height: 180px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.card_btn {
+    width: 270px;
+    height: 41px;
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+    color: #FFFFFF;
+    font-size: 12px;
+    line-height: 18px;
+    border: none;
+}
+
+.backet_img {
+    width: 24px;
+    height: 24px;
+}
+
+.wishlistcard_title {
+    color: #000000;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.wishlist_price {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.wishlistcard_price {
+    color: #DB4444;
+}
+
+.wishlistcard_discount {
+    color: #000000;
+}
+.card2 {
+    width: 270px;
+    height: 250px;
+    background-color: #F5F5F5;
+}
+.cupons2 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin: 12px;
+}
+.card3 {
+    width: 270px;
+    height: 250px;
+    background-color: #F5F5F5;
+}
+.card3_img {
+    display: block;
+    width: 178px;
+    height: 180px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+.card4 {
+    width: 270px;
+    height: 250px;
+    background-color: #F5F5F5;
+}
 
 /* ! Ulviyya start */
 .about {
