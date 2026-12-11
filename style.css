@@ -110,3 +110,116 @@ video {
 [hidden] {
   display: none;
 }
+
+
+/* home header start */
+
+.spacer{
+  padding-inline: 10rem;
+  padding-block: .5rem;
+
+}
+
+.header{
+  display: flex;
+  flex-direction: column;
+}
+
+.header__shopnow{
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+
+}
+.shopnow__align{
+  flex-grow: 1;
+}
+.shopnow__content{
+  display: flex;
+  justify-content: center;
+  flex-grow: 3;
+
+  /* background-color: blue; */
+
+  p{
+    letter-spacing: 1px;
+  }
+
+  a{
+    margin-left: 10px;
+  }
+}
+.header__language{
+  flex-grow: 1;
+  text-align: end;
+  
+  /* background-color: violet; */
+}
+
+.header__nav{
+  display: flex;
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.header__logo{
+  flex-grow: 1;
+  a{
+    font-weight: bold;
+    font-size: 2rem;
+  }
+}
+
+.header__nav__links{
+  /* background-color: yellow; */
+
+  flex-grow: 1;
+  ul{
+    display: flex;
+    gap: 2rem;
+  }
+}
+
+.header__func{
+  /* background-color: red;
+  padding-block: 1rem; */
+
+  flex-grow: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+
+  form{
+    background-color: hsl(0, 0%, 93%);
+    height: fit-content;
+  }
+
+  input{
+    background-color: hsl(0, 0%, 93%);
+    height: 100%;
+    padding: 5px 15px;
+  }
+
+  input:focus-within{
+    outline: none;
+  }
+
+  button{
+    padding: 5px 15px;
+  }
+}
+
+/* silme */
+/*
+.header__func:has(input:hover) form{
+  border: 2px solid gray;
+}
+*/
+
+.header__func:has(input:focus-within) form{
+  border: 2px solid gray;
+}

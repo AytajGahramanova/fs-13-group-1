@@ -7,26 +7,31 @@
     <link rel="stylesheet" href="style.css" />
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  
+    <!-- Figma Design URI -->
+    <!-- https://www.figma.com/design/vwY6lMPpcoAPFZ7KesXgxV/Full-E-Commerce-Website-UI-UX-Design--Community-?node-id=1-3&p=f&t=SAT2qAOYaRrH9MQu-0 -->
   </head>
   <body>
-    <header>
+    <header class="header">
 
-      <section class="header__shopnow">
-        <div>
+      <section class="header__shopnow spacer">
+        <div class="shopnow__align"></div>
+
+        <div class="shopnow__content">
           <p>Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%!</p>
           <a href="">ShopNow</a>
         </div>
 
-        <div class="header__language"></div>
+        <div class="header__language">aze</div>
       </section>
 
-      <article>
+      <article class="header__nav spacer">
 
         <div class="header__logo">
-          <a href=""></a>
+          <a href="">Exclusive</a>
         </div>
   
-        <nav class="header__nav">
+        <nav class="header__nav__links">
           <ul>
             <li><a href="">Home</a></li>
             <li><a href="">Contact</a></li>
@@ -35,10 +40,11 @@
           </ul>
         </nav>
   
-        <section class="header_func">
+        <section class="header__func">
           <form action="">
             <input type="text" name="search" placeholder="what are you looking for">
-            <i class="fa-brands fa-sistrix"></i>
+            <button><i class="fa-brands fa-sistrix"></i></button>
+            
           </form>
   
           <a href="">
