@@ -1,4 +1,4 @@
-
+/* Ali start */
 *,
 ::before,
 ::after {
@@ -115,7 +115,7 @@ video {
 /* home header start */
 
 .spacer{
-  padding-inline: 10rem;
+  padding-inline: 8rem;
   padding-block: .5rem;
 
 }
@@ -138,10 +138,8 @@ video {
 .shopnow__content{
   display: flex;
   justify-content: center;
-  flex-grow: 3;
 
-  /* background-color: blue; */
-
+  flex-grow: 6;
   p{
     letter-spacing: 1px;
   }
@@ -153,8 +151,7 @@ video {
 .header__language{
   flex-grow: 1;
   text-align: end;
-  
-  /* background-color: violet; */
+
 }
 
 .header__nav{
@@ -196,6 +193,9 @@ video {
   form{
     background-color: hsl(0, 0%, 93%);
     height: fit-content;
+
+
+    border-radius: 6px;
   }
 
   input{
@@ -222,4 +222,600 @@ video {
 
 .header__func:has(input:focus-within) form{
   border: 2px solid gray;
+
 }
+
+.hero{
+  border-top: 1px solid gray;
+  display: flex;
+  padding-block: 0;
+
+  /* border: 2px solid blue; */
+}
+
+.hero__categories{
+  flex-grow: 4;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+
+  border-inline-end: 1px solid gray;
+  
+  /* border-inline: 2px solid red; */
+}
+
+.hero__category{
+  max-width: fit-content;
+}
+button.hero__category{
+  max-width: calc(100% - 1rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 1rem;
+
+  /* background-color: blue; */
+
+  i{
+    font-size: .8rem;
+  }
+}
+
+.hero__image-section{
+  flex-grow: 8;
+  padding: 2rem;
+
+  /* border: 2px solid brown; */
+}
+
+.hero__image__wrapper{
+  
+  border: 2px solid green;
+
+  background-color: black;
+
+  display: flex;
+  justify-content: space-between;
+
+  position: relative;
+  & > .dots{
+    position: absolute;
+    bottom: 0;
+
+    width: 20%;
+    height: 20px;
+    /* background-color: red; */
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    justify-content: space-evenly;
+
+    & > .dot{
+      width: 15px;
+      height: 15px;
+      background-color: hsl(0, 0%, 43%);
+      border-radius: 50%;
+    }
+
+    & > .dot3{
+      background-color: red;
+      border: 3px solid white;
+    }
+
+  }
+}
+
+.hero__image__text__wrapper{
+  color: white;
+  padding: 2rem;
+
+  /* border: 4px solid white; */
+
+  & > div{
+    margin-bottom: 1rem;
+  }
+
+}
+
+.phone__name__logo{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  /* border: 4px solid white; */
+
+  i{
+    font-size: 3rem;
+  }
+  span{
+    font-size: 1.2rem;
+  }
+}
+
+.phone__text{
+  font-size: 3rem;
+  padding-left: 1rem;
+  line-height: 60px;
+  font-weight: 600;
+  word-spacing: 5px;
+}
+
+.phone-shopnow-wrapper{
+  padding-left: 1rem;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+
+  a{
+    font-size: 1.3rem;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+  }
+}
+/* Ali end */
+
+
+/* Roya start */
+.sign-up{
+       width: 1440px;
+    display: flex;
+    align-items: center;
+    gap: 129px;
+    img{
+   width: 805px;
+    height: 781px;
+    object-fit: cover;
+
+}
+}
+
+.signup-form{
+width: 371px;
+height: 530px;
+margin-right: 135px;
+form{
+    display: flex;
+flex-direction: column;
+justify-content: center;
+}
+h5{
+     width: 345px;
+    font-size: 36px;
+    line-height: 30px;
+    letter-spacing: 4%;
+    color:#000000;
+    margin-bottom: 24px;
+}
+.signup__p{
+    font-size: 16px;
+    line-height: 24px;
+color:#000000;
+margin-bottom: 48px;
+}
+input{
+     border: none;
+    outline: none;
+    border-bottom: 1px solid #000;
+    margin-bottom: 40px;
+}
+button{
+    border: none;
+    width: 371px;
+    height: 56px;
+    font-size: 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    line-height: 24px;
+    cursor: pointer;
+}
+a{
+    color: #000000;
+    margin-left: 16px;
+}
+}
+.form-btn{
+    background-color:#DB4444;
+    color: #FAFAFA;
+}
+.google_btn{
+     display: flex;
+     gap: 16px;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border: 1px solid #000000 !important;
+}
+.google_btn img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+.already-text{
+    color: #000000;
+    letter-spacing: 0%;
+    margin-left: 61px;
+}
+
+.logIn{
+      width: 1440px;
+    display: flex;
+    align-items: center;
+    gap: 129px;
+    img{
+width: 805px;
+height: 781px;
+}
+}
+.logIn-form{
+    width: 371px;
+    height: 326px;
+    margin-right: 135px;
+form{
+    display: flex;
+flex-direction: column;
+justify-content: center;
+}
+h6{
+    width: 345px;
+    font-size: 36px;
+    line-height: 30px;
+    letter-spacing: 4%;
+    color:#000000;
+    margin-bottom: 24px;
+}
+.logIn__p {
+    font-size: 16px;
+    line-height: 24px;
+    color: #000;
+    margin-bottom: 48px;
+}
+input{
+     border: none;
+    border-bottom: 1px solid #000;
+    margin-bottom: 48px;
+}
+.logIn-btn{
+    width: 143px;
+    height: 56px;
+    background-color: #DB4444;
+    color: #FAFAFA;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.password__text{
+    color: #DB4444;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+}
+.btn-p{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.wishlist-class {
+   width: 1170px;
+    height: 320px;
+    margin: 0 auto;
+    gap: 30px;
+    border: none;
+    border-radius: 8px;
+}
+.wishlist_home{
+    width: 1170px;
+    height: 56px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    .wishlist_btn{
+        width: 223px;
+        height: 56px;
+        background-color:white;
+    }
+}
+.wislist_card {
+    width: 1170px; 
+    height: 320px;
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-around;
+    gap: 30px;
+}
+.card1 {
+    width: 270px;
+    height: 250px;
+    background-color: #F5F5F5;
+}
+
+.cupons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 12px;
+}
+
+.card1_img {
+    display: block;
+    width: 190px;
+    height: 180px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.card_btn {
+    width: 270px;
+    height: 41px;
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+    color: #FFFFFF;
+    font-size: 12px;
+    line-height: 18px;
+    border: none;
+}
+
+.backet_img {
+    width: 24px;
+    height: 24px;
+}
+
+.wishlistcard_title {
+    color: #000000;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.wishlist_price {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.wishlistcard_price {
+    color: #DB4444;
+}
+
+.wishlistcard_discount {
+    color: #000000;
+}
+.card2 {
+    width: 270px;
+    height: 250px;
+    background-color: #F5F5F5;
+}
+.cupons2 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin: 12px;
+}
+.card3 {
+    width: 270px;
+    height: 250px;
+    background-color: #F5F5F5;
+}
+.card3_img {
+    display: block;
+    width: 178px;
+    height: 180px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+.card4 {
+    width: 270px;
+    height: 250px;
+    background-color: #F5F5F5;
+}
+
+/* Roya end */
+
+/* ! Ulviyya start */
+.about {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 60px;
+    font-family: Arial, sans-serif;
+}
+
+.about__story {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 70px;
+}
+
+.about__story-content {
+    flex: 1;
+}
+
+.about__breadcrumb {
+    display: flex;
+    gap: 12px;
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 90px;
+}
+
+.about__breadcrumb span:last-child {
+    color: #000;
+}
+
+.about__title {
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.about__text {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.about__story-image {
+    flex: 1;
+}
+
+.about__story-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+
+.about__statistics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-bottom: 80px;
+}
+
+.about__stat-card {
+    border: 1px solid #ddd;
+    padding: 25px 10px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.about__stat-card--active {
+    background-color: #db4444;
+    color: white;
+}
+
+.about__stat-icon {
+    width: 55px;
+    height: 55px;
+    background-color: #000;
+    color: white;
+    border: 6px solid #ddd;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-size: 20px;
+}
+
+.about__stat-card--active .about__stat-icon {
+    background-color: white;
+    color: black;
+}
+
+.about__stat-number {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.about__stat-text {
+    font-size: 12px;
+}
+
+
+.about__team {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.about__team-card {
+    width: 100%;
+}
+
+.about__team-image {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: top;
+    background-color: #f5f5f5;
+    margin-bottom: 15px;
+}
+
+.about__team-name {
+    font-size: 23px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.about__team-role {
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.about__team-social {
+    display: flex;
+    gap: 15px;
+}
+
+.about__team-social a {
+    color: black;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.about__team-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 90px;
+}
+
+.about__team-dots span {
+    width: 10px;
+    height: 10px;
+    background-color: #ccc;
+    border-radius: 50%;
+}
+
+.about__team-dots .about__team-dot--active {
+    background-color: #db4444;
+}
+
+
+.about__services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    text-align: center;
+    padding: 10px 0 30px;
+}
+
+.about__service-icon {
+    width: 65px;
+    height: 65px;
+    background-color: black;
+    color: white;
+    border: 7px solid #ddd;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 24px;
+}
+
+.about__service-title {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.about__service-text {
+    font-size: 12px;
+    color: #555;
+}
+
+
+/* ! Ulviyya end */
+
