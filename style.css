@@ -831,10 +831,11 @@ input{
     align-items: center;
     justify-content: space-between;
 }
+/* wishlist start */
 .wishlist-class {
    width: 1170px;
     height: 320px;
-    margin: 0 auto;
+  margin: 96px auto 140px;
     gap: 30px;
     border: none;
     border-radius: 8px;
@@ -842,13 +843,25 @@ input{
 .wishlist_home{
     width: 1170px;
     height: 56px;
+    margin-bottom: 60px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    align-items: center;
     .wishlist_btn{
         width: 223px;
         height: 56px;
         background-color:white;
+        border: 1px solid #000000;
+        border-radius: 5px;
+    }
+    h5{
+      width: 112px;
+      height: 26px;
+      font-size: 22px;
+      line-height: 26px;
+      color: #000000;
+      
     }
 }
 .wislist_card {
@@ -946,6 +959,50 @@ input{
 .card4 {
     width: 270px;
     height: 250px;
+    background-color: #F5F5F5;
+}
+.justforyou {
+    width: 1170px;
+    height: 466px;
+     margin: 0 auto 140px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    .see_all{
+      width: 150px;
+      height: 56px;
+  background-color:white;
+        border: 1px solid #000000;
+        border-radius: 5px;
+    }
+}
+
+.just_title {
+    width: 1170px;
+    height: 56px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.just_imgp {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.just_card {
+    width: 1170px;
+    height: 350px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 30px;
+}
+
+.just_card1 {
+    width: 270px;
+    height: 350px;
     background-color: #F5F5F5;
 }
 
