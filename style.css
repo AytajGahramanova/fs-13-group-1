@@ -686,6 +686,8 @@ footer{
 /* Roya start */
 .sign-up{
        width: 1440px;
+       margin-top: 76px;
+       margin-bottom: 140px;
     display: flex;
     align-items: center;
     gap: 129px;
@@ -709,6 +711,7 @@ justify-content: center;
 h5{
      width: 345px;
     font-size: 36px;
+    font-weight: 600;
     line-height: 30px;
     letter-spacing: 4%;
     color:#000000;
@@ -742,7 +745,7 @@ a{
 }
 }
 .form-btn{
-    background-color:#DB4444;
+background-color: var( --site-red-clr);
     color: #FAFAFA;
 }
 .google_btn{
@@ -766,6 +769,8 @@ a{
 
 .logIn{
       width: 1440px;
+       margin-top: 76px;
+       margin-bottom: 140px;
     display: flex;
     align-items: center;
     gap: 129px;
@@ -786,6 +791,7 @@ justify-content: center;
 h6{
     width: 345px;
     font-size: 36px;
+    font-weight: 600;
     line-height: 30px;
     letter-spacing: 4%;
     color:#000000;
@@ -799,20 +805,21 @@ h6{
 }
 input{
      border: none;
+      outline: none;
     border-bottom: 1px solid #000;
     margin-bottom: 48px;
 }
 .logIn-btn{
     width: 143px;
     height: 56px;
-    background-color: #DB4444;
+    background-color:var(--site-red-clr);
     color: #FAFAFA;
     border: none;
     border-radius: 5px;
     cursor: pointer;
 }
 .password__text{
-    color: #DB4444;
+    color: var(--site-red-clr);
     font-size: 16px;
     line-height: 24px;
     letter-spacing: 0%;
@@ -907,7 +914,7 @@ input{
 }
 
 .wishlistcard_price {
-    color: #DB4444;
+    color: var(--site-red-clr);
 }
 
 .wishlistcard_discount {
