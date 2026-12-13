@@ -971,6 +971,9 @@ input{
     .see_all{
       width: 150px;
       height: 56px;
+      font-size: 16px;
+      line-height: 24px;
+      font-weight: 600;
   background-color:white;
         border: 1px solid #000000;
         border-radius: 5px;
@@ -989,6 +992,14 @@ input{
     display: flex;
     align-items: center;
     gap: 16px;
+    
+    p{
+      width: 120px;
+      height: 26px;
+      font-size: 20px;
+      line-height: 26px;
+      color: #000000;
+    }
 }
 
 .just_card {
@@ -998,12 +1009,42 @@ input{
     flex-direction: row;
     justify-content: flex-start;
     gap: 30px;
+    .just_img{
+      width: 190px;
+      height: 180px;
+      margin: 0 auto;
+    }
 }
 
 .just_card1 {
     width: 270px;
-    height: 350px;
+    height: 250px;
     background-color: #F5F5F5;
+    .iconss{
+display: flex;
+gap: 12px;
+justify-content: space-between;
+margin: 12px;
+    }
+    .icons{
+      display: flex;
+gap: 12px;
+justify-content: flex-end;
+margin: 12px;
+    }
+    h6{
+      font-size: 16px;
+      line-height: 24px;
+      width: 206px;
+      height: 24px;
+      font-weight: 500;
+      color: #000000;
+      margin-top: 16px;
+      margin-bottom: 8px;
+    }
+    .stars{
+      margin-top: 8px;
+    }
 }
 
 /* Roya end */
