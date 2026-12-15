@@ -1240,25 +1240,26 @@ footer{
 
 
 /* Roya start */
-.sign-up{
-       width: 1440px;
-       margin-top: 76px;
-       margin-bottom: 140px;
+.sign-up {
+    width: 100%;
+    max-width: 1440px;
+    margin: 76px auto 140px;
     display: flex;
     align-items: center;
-    gap: 129px;
-    img{
-   width: 805px;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.sign-up > img {
+    width: 805px;
     height: 781px;
     object-fit: cover;
-
-}
 }
 
 .signup-form{
-width: 371px;
-height: 530px;
-margin-right: 135px;
+  width: 371px;
+    height: 530px;
+    margin-right: 135px;
 form{
     display: flex;
 flex-direction: column;
@@ -1329,7 +1330,7 @@ background-color: var( --site-red-clr);
        margin-bottom: 140px;
     display: flex;
     align-items: center;
-    gap: 129px;
+    gap: 85px;
     img{
 width: 805px;
 height: 781px;
@@ -1388,15 +1389,15 @@ input{
     justify-content: space-between;
 }
 /* wishlist start */
+
 .wishlist-class {
-   width: 1170px;
-    height: 320px;
-  margin: 96px auto 140px;
-    gap: 30px;
-    border: none;
-    border-radius: 8px;
+    width: 1170px;
+    margin: 96px auto 140px;
+      font-family: "Poppins", sans-serif;
+
 }
-.wishlist_home{
+
+.wishlist_home {
     width: 1170px;
     height: 56px;
     margin-bottom: 60px;
@@ -1404,74 +1405,103 @@ input{
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    .wishlist_btn{
-        width: 223px;
-        height: 56px;
-        background-color:white;
-        border: 1px solid #000000;
-        border-radius: 5px;
-    }
-    h5{
-      width: 112px;
-      height: 26px;
-      font-size: 22px;
-      line-height: 26px;
-      color: #000000;
-      
-    }
 }
+
+.wishlist_btn {
+    width: 223px;
+    height: 56px;
+    background-color: white;
+    border: 1px solid #000;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.wishlist_home h5 {
+    font-size: 22px;
+    line-height: 26px;
+    color: #000;
+    margin: 0;
+}
+
+
 .wislist_card {
-    width: 1170px; 
-    height: 320px;
+    width: 1170px;
     display: flex;
-    flex-direction: row; 
-    justify-content: space-around;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
     gap: 30px;
 }
-.card1 {
+
+/* Bütün kartlar */
+.card1,
+.card2,
+.card3,
+.card4 {
     width: 270px;
-    height: 250px;
-    background-color: #F5F5F5;
-}
-
-.cupons {
+    height: 322px;
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin: 12px;
+    flex-direction: column;
+    position: relative;
+    background-color: white;
+    box-sizing: border-box;
 }
 
+.cupons,
+.cupons2 {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    right: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 2;
+}
+
+.cupons img,
+.cupons2 img {
+    object-fit: contain;
+    cursor: pointer;
+}
+
+/* Məhsul şəkilləri */
 .card1_img {
     display: block;
-    width: 190px;
-    height: 180px;
+    width: 270px;
+    height: 208px;
     object-fit: contain;
-    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #F5F5F5;
 }
 
 .card_btn {
     width: 270px;
-    height: 41px;
+    min-height: 41px;
     display: flex;
     gap: 8px;
     justify-content: center;
     align-items: center;
-    background-color: #000000;
-    color: #FFFFFF;
+    background-color: #000;
+    color: #fff;
     font-size: 12px;
     line-height: 18px;
     border: none;
+    cursor: pointer;
 }
 
 .backet_img {
     width: 24px;
     height: 24px;
+    object-fit: contain;
 }
 
 .wishlistcard_title {
-    color: #000000;
+    color: #000;
     font-size: 16px;
     line-height: 24px;
+    margin: 12px 0 4px;
 }
 
 .wishlist_price {
@@ -1480,7 +1510,144 @@ input{
     gap: 12px;
     font-size: 16px;
     line-height: 24px;
+    margin: 0;
 }
+
+.wishlistcard_price {
+    color: #DB4444;
+    margin: 0;
+}
+
+.wishlistcard_discount {
+    color: #808080;
+    margin: 0;
+}
+.delete_icon {
+    width: 34px;
+    height: 34px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    color: black;
+    cursor: pointer;
+}
+
+.justforyou {
+    width: 1170px;
+    margin: 0 auto 140px;
+}
+
+.just_title {
+    width: 1170px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.just_imgp {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    p{
+      font-size: 20px;
+      line-height: 26px;
+        font-family: "Poppins", sans-serif;
+
+    }
+}
+
+.just_card {
+    width: 1170px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.just_card1 {
+    width: 270px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+}
+
+.iconss,
+.icons {
+    width: 270px;
+    height: 40px;
+    background-color: #F5F5F5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    box-sizing: border-box;
+    .delete_icon{
+      margin-top: 12px;
+    }
+    img{
+      margin-top: 10px;
+    }
+}
+
+
+.just_img {
+    width: 270px;
+    height: 180px;
+    object-fit: contain;
+    background-color: #F5F5F5;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.just_card1 .card_btn {
+    width: 270px;
+    height: 41px;
+}
+
+.just_card1 h6 {
+    font-size: 16px;
+    margin: 12px 0 8px;
+}
+
+.just_card1 .wishlist_price {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.starts {
+    width: 160px;
+    height: 30px;
+    margin-top: 8px;
+    span{
+      color: #444;
+      margin-left: 8px;
+    }
+}
+.wishlistcard_price{
+  color: var(--site-red-clr);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+}
+ .wishlistcard_discount{
+    color: #444;
+  }
+  .see_all{
+    width: 150px;
+    height: 56px;
+    border: 1px solid #444;
+    border-radius: 5px;
+      font-family: "Poppins", sans-serif;
+
+  }
+
+/* Roya end */
 
 /* Azar start account */
 
