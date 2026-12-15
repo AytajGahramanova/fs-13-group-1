@@ -885,6 +885,53 @@
       </div>
     </section>
   </footer>
+
+  <script>
+      let coundownDate= new Date().setSeconds(new Date().getSeconds() + 100_000)
+
+      let timerInterval;
+
+      const daysElem= document.querySelector('.days'),
+            hoursElem= document.querySelector('.hours'),
+            minutesElem= document.querySelector('.minutes'),
+            secondsElem= document.querySelector('.seconds')
+      ;
+
+      const formatTime1= (time)=>{
+        if(time < 10){
+          return `0${time}`
+        }else{
+          return time
+        }
+      }
+
+      const startCountDown= ()=>{
+      const now= new Date().getTime()
+      const countdown= new Date(coundownDate).getTime()
+      const difference= (countdown - now) / 1000
+
+      if(difference<0){
+        return
+      }
+
+      let days= Math.floor(difference / (24*60*60))
+      let hours= Math.floor( (difference % (24*60*60)) / (60*60))
+      let minutes= Math.floor( (difference % (60*60)) / 60)
+      let seconds= Math.floor(difference % 60)
+
+      daysElem.innerText=formatTime1(days)
+      hoursElem.innerText=formatTime1(hours)
+      minutesElem.innerText=formatTime1(minutes)
+      secondsElem.innerText=formatTime1(seconds)
+    }
+
+    window.addEventListener('load',()=>{
+      startCountDown()
+      timerInterval= setInterval(() => {
+        startCountDown()
+      }, 1000);
+    })
+    </script>
 </body>
 
 </html>
