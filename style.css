@@ -190,7 +190,7 @@ video {
 }
 
 .header__nav__links {
-  grid-column: 5/8;
+  grid-column: 5/9;
   align-self: center;
 
   ul {
@@ -200,7 +200,7 @@ video {
 }
 
 .header__func {
-  grid-column: 6/11;
+  grid-column: 9/11;
 
   align-self: center;
 
