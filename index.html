@@ -107,7 +107,7 @@
           </form>
 
           <div>
-            <a href="">
+            <a href="./wishlist.html">
               <i class="fa-regular fa-heart"></i>
             </a>
             <a href="">
@@ -933,6 +933,16 @@
         startCountDown()
       }, 1000);
     })
+
+    const buttons= document.querySelectorAll('button.hero__category')
+    console.log(buttons)
+    buttons.forEach(btn=>btn.addEventListener('click',()=>{
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active')
+      }else{
+        btn.classList.add('active')
+      }
+    }))
     </script>
 </body>
 

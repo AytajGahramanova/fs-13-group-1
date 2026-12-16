@@ -235,6 +235,10 @@ video {
     align-items: center;
     gap: .3rem;
   }
+
+  div a:hover{
+    color: red;
+  }
 }
 
 /*
@@ -376,7 +380,14 @@ button.hero__category {
 
   i {
     font-size: .8rem;
+
+    transition: rotate .3s;
   }
+}
+
+.hero__category.active i{
+  rotate: 90deg;
+  color: red;
 }
 
 .hero__image-section {
