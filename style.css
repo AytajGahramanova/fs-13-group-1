@@ -1655,15 +1655,17 @@ input{
 
 
 .account_section {
-       margin: 0 auto;
-      width: 80%;
+    margin: 0 auto;
+    width: 80%;
     font-family: "Poppins", sans-serif;
 
 }
-.account_head{
+.account_head{    
+  margin: 0 auto;
+    width: 100%; 
     display: flex;
     justify-content: space-between;
-    margin: 80px 0px ;
+    margin: 80px 0px 80px 0px;
 }
 .account_head_parts{
     display: flex;
@@ -1977,7 +1979,7 @@ input{
 
 /* Azer 404NOTFOUND start */
 
-.account_head{
+.account_head1{
   margin: 0 auto;
   width: 80%;
   margin-top: 80px;
@@ -2014,3 +2016,122 @@ input{
 
 }
 /* Azer 404NOTFOUND end */
+
+
+
+/* Azer starts card */
+.cart_section {
+margin: 0 auto;
+width: 80%;
+ font-family: "Poppins", sans-serif;
+  
+}
+.cart_div{
+margin: 80px 135px;
+ font-family: "Poppins", sans-serif;
+
+}
+table {
+  width: 1170px;
+  border-collapse: collapse !important;
+  border-spacing: 0 15px !important;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 18px 12px;
+  vertical-align: middle;
+}
+
+thead th {
+  font-weight: 500;
+  color: #555;
+}
+
+
+.product_cell {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  vertical-align: middle;
+  margin-right: 14px;
+  }
+}
+
+.product_cell span {
+  vertical-align: middle;
+}
+.notFoundBtn{
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  button{
+    padding: 16px 48px;
+    background-color: transparent;
+    border: 1px solid #868686;
+     font-family: "Poppins", sans-serif;
+  }
+}
+
+.drugi{
+  margin: 80px 135px 117px 135px;
+  display: flex;
+  gap: 173px;
+  .drugi_perviy button{
+    padding: 16px 48px;
+    background-color: #db4444;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    width: 211px;
+    height: 56px;
+  }
+}
+.drugi_perviy{
+  display: flex;
+  gap: 16px;
+}
+.drugi_input{
+  padding: 16px 0px 16px 24px;
+  font-family: "Poppins", sans-serif;
+}
+.drugi_cart {
+  border: 1px solid black;
+  border-radius: 5px;
+    font-family: "Poppins", sans-serif;
+    padding: 32px 24px 32px 24px;
+  p{
+  margin-bottom: 24px;
+  }
+  button{
+    border: none;
+    border-radius: 5px;
+    margin-top: 16px;
+    background-color: #db4444;
+    color: white;
+    padding: 16px 48px;
+    font-family: "Poppins", sans-serif;
+
+  }
+.drugi_cart_part{
+  display: flex;
+  justify-content: space-between;
+}
+.xett{
+  width: 422px;
+  height: 1px;
+  background-color: black;
+  margin-bottom: 16px;
+}
+}
+.drugi_price{
+  display: inline-block;
+  margin-left: 231px;
+  margin-bottom: 16px;
+}
+
+/* Azer end card */

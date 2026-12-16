@@ -4,6 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+      integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -12,57 +19,60 @@
     />
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
-      <header class="header">
+  <header class="header">
+    <section class="header__shopnow spacer">
+      <div class="shopnow__align"></div>
 
-      <section class="header__shopnow spacer">
-        <div class="shopnow__align"></div>
+      <div class="shopnow__content">
+        <p>
+          Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%!
+        </p>
+        <a href="">ShopNow</a>
+      </div>
 
-        <div class="shopnow__content">
-          <p>Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%!</p>
-          <a href="">ShopNow</a>
-        </div>
+      <button class="header__language">
+        <span>English</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+    </section>
 
-        <button class="header__language">
-          <span>English</span>
-          <i class="fa-solid fa-chevron-down"></i>
-        </button>
+    <article class="header__nav spacer">
+      <div class="header__logo">
+        <a href="">Exclusive</a>
+      </div>
+
+      <nav class="header__nav__links">
+        <ul>
+          <li><a href="">Home</a></li>
+          <li><a href="">Contact</a></li>
+          <li><a href="">About</a></li>
+          <li><a href="signup.html">Signup</a></li>
+        </ul>
+      </nav>
+
+      <section class="header__func">
+        <form action="">
+          <input
+            type="text"
+            name="search"
+            placeholder="what are you looking for"
+          />
+          <button><i class="fa-brands fa-sistrix"></i></button>
+        </form>
+
+        <a href="">
+          <i class="fa-regular fa-heart"></i>
+        </a>
+
+        <a href="">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </a>
       </section>
-
-      <article class="header__nav spacer">
-
-        <div class="header__logo">
-          <a href="">Exclusive</a>
-        </div>
-  
-        <nav class="header__nav__links">
-          <ul>
-            <li><a href="">Home</a></li>
-            <li><a href="">Contact</a></li>
-            <li><a href="">About</a></li>
-            <li><a href="signup.html">Signup</a></li>
-          </ul>
-        </nav>
-  
-        <section class="header__func">
-          <form action="">
-            <input type="text" name="search" placeholder="what are you looking for">
-            <button><i class="fa-brands fa-sistrix"></i></button>
-            
-          </form>
-  
-          <a href="">
-            <i class="fa-regular fa-heart"></i>
-          </a>
-  
-          <a href="">
-            <i class="fa-solid fa-cart-shopping"></i>
-          </a>
-        </section>
-      </article>
-
-    </header>
-    <div class="account_head">
+    </article>
+  </header>
+  <body>
+    <div class="account_head1">
+      <div class="account_head">
       <div class="account_head_parts">
         <p class="horrible">Home</p>
         /
@@ -73,6 +83,7 @@
         <p class="horrible2">My Rimel!</p>
       </div>
     </div>
+    </div>
     <div class="NotFound">
       <p class="didnFound">404 Not Found</p>
       <p class="didnFoundText">
@@ -80,22 +91,25 @@
       </p>
       <button>Back to home page</button>
     </div>
-        <footer>
+    <footer>
       <article class="footer__content spacer">
         <section class="exclusive">
           <h2><b>Exclusive</b></h2>
           <p><b>Subscribe</b></p>
           <p>Get 10% off your first order</p>
           <form action="">
-            <input type="text" placeholder="enter your email">
+            <input type="text" placeholder="enter your email" />
             <button>
-              <img src="./assets/images/Vector.png" alt="">
+              <img src="./assets/images/Vector.png" alt="" />
             </button>
           </form>
         </section>
         <section class="support">
           <h2><b>Support</b></h2>
-          <p>111 Bijoy sarani, Dhaka, <br> DH 1515, Bangladesh.</p>
+          <p>
+            111 Bijoy sarani, Dhaka, <br />
+            DH 1515, Bangladesh.
+          </p>
           <p>exclusive@gmail.com</p>
           <p>+88015-88888-9999</p>
         </section>
@@ -119,11 +133,13 @@
           <span>save 3% with app new user only</span>
           <div class="qr__store">
             <div class="qr">
-              <img src="./assets/images/Qrcode 1.png" alt="">
+              <img src="./assets/images/Qrcode 1.png" alt="" />
             </div>
             <div class="stores">
-              <div><img src="./assets/images/google-image.png" alt=""></div>
-              <div><img src="./assets/images/download-appstore.png" alt=""></div>
+              <div><img src="./assets/images/google-image.png" alt="" /></div>
+              <div>
+                <img src="./assets/images/download-appstore.png" alt="" />
+              </div>
             </div>
           </div>
           <div class="social__links">
@@ -134,7 +150,7 @@
           </div>
         </section>
       </article>
-      <hr>
+      <hr />
       <section class="copyright">
         <div>
           <!-- <img src="./assets/images/Group.png" alt=""> -->
